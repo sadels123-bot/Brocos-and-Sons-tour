@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450">
+<rect width="700" height="450" rx="28" fill="#e9e4d4"/>
+<circle cx="565" cy="95" r="58" fill="#d9c57d"/>
+<path d="M0 330 Q180 270 350 330 T700 325 V450 H0Z" fill="#b49b63"/>
+<g fill="#3d4037">
+<ellipse cx="350" cy="260" rx="145" ry="78"/>
+<circle cx="245" cy="220" r="65"/>
+<ellipse cx="210" cy="220" rx="48" ry="70" fill="#505147"/>
+<path d="M205 250 Q150 330 200 370 Q235 335 235 270Z"/>
+<path d="M290 315 v90 h30 v-88 M400 315 v90 h30 v-88 M480 300 v105 h30 v-105" stroke="#3d4037" stroke-width="25"/>
+<path d="M195 215 Q125 205 130 155" fill="none" stroke="#f0e6c7" stroke-width="8"/>
+<circle cx="260" cy="205" r="6" fill="#e8c873"/>
+</g>
+<text x="35" y="55" font-family="Georgia,serif" font-size="28" fill="#1d3b32">ELEPHANT</text>
+</svg>

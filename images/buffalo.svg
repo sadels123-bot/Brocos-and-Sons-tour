@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450">
+<rect width="700" height="450" rx="28" fill="#e9e4d4"/>
+<circle cx="565" cy="95" r="58" fill="#d9c57d"/>
+<path d="M0 335 Q190 275 350 335 T700 330 V450 H0Z" fill="#b49b63"/>
+<g fill="#302b25">
+<ellipse cx="360" cy="275" rx="155" ry="72"/>
+<circle cx="240" cy="225" r="68"/>
+<path d="M195 200 Q130 150 115 185 Q140 225 205 230" fill="none" stroke="#302b25" stroke-width="25"/>
+<path d="M285 325 v90 h28 M420 325 v90 h28 M490 315 v105 h28" stroke="#302b25" stroke-width="25"/>
+<path d="M200 175 Q245 135 290 175" fill="none" stroke="#e4d6b0" stroke-width="12"/>
+</g>
+<text x="35" y="55" font-family="Georgia,serif" font-size="28" fill="#1d3b32">BUFFALO</text>
+</svg>

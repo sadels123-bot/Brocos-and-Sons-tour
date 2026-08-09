@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450">
+<rect width="700" height="450" rx="28" fill="#e9e4d4"/>
+<circle cx="565" cy="95" r="58" fill="#d9c57d"/>
+<path d="M0 335 Q190 275 350 335 T700 330 V450 H0Z" fill="#b49b63"/>
+<g>
+<ellipse cx="365" cy="275" rx="155" ry="65" fill="#6b4a27"/>
+<circle cx="250" cy="225" r="95" fill="#4a3422"/>
+<circle cx="250" cy="225" r="62" fill="#b88a4c"/>
+<path d="M315 320 v90 h28 M450 320 v90 h28" stroke="#6b4a27" stroke-width="28"/>
+<path d="M505 275 Q615 240 620 160" fill="none" stroke="#6b4a27" stroke-width="20"/>
+<circle cx="232" cy="215" r="5" fill="#1d1b18"/><circle cx="267" cy="215" r="5" fill="#1d1b18"/>
+</g>
+<text x="35" y="55" font-family="Georgia,serif" font-size="28" fill="#1d3b32">LION</text>
+</svg>

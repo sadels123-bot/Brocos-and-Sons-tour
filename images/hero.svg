@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#183d36"/><stop offset="1" stop-color="#6f8b59"/>
+  </linearGradient>
+  <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a98b4b"/><stop offset="1" stop-color="#5b4526"/>
+  </linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1250" cy="190" r="90" fill="#e8c873" opacity=".9"/>
+<path d="M0 500 Q260 420 500 500 T1000 480 T1600 500 V900 H0Z" fill="url(#ground)"/>
+<g fill="#243a28">
+  <path d="M120 530 l45-190 45 190z M145 450 l-70-65 85 35 55-55-35 85z"/>
+  <path d="M1370 520 l55-210 55 210z M1400 430 l-85-70 100 40 65-65-35 100z"/>
+</g>
+<!-- elephant -->
+<g fill="#2f3029">
+  <ellipse cx="420" cy="570" rx="180" ry="95"/>
+  <circle cx="280" cy="520" r="78"/>
+  <ellipse cx="245" cy="515" rx="58" ry="80" fill="#3b3b31"/>
+  <path d="M225 555 Q170 650 215 705 Q250 675 250 590Z"/>
+  <path d="M350 640 v130 h35 V645 M475 640 v130 h35 V645 M550 620 v140 h35 V620" stroke="#2f3029" stroke-width="28"/>
+  <path d="M215 520 Q150 500 150 455" fill="none" stroke="#d9c9a1" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="300" cy="505" r="6" fill="#e8c873"/>
+</g>
+<!-- lion -->
+<g fill="#3b2a1d">
+  <ellipse cx="920" cy="610" rx="150" ry="65"/>
+  <circle cx="790" cy="555" r="62"/>
+  <circle cx="790" cy="555" r="92" fill="#6b4a27"/>
+  <circle cx="790" cy="555" r="57" fill="#b88a4c"/>
+  <path d="M860 650 v90 h28 V650 M1000 650 v90 h28 V650"/>
+  <path d="M1045 610 Q1170 560 1190 470" fill="none" stroke="#3b2a1d" stroke-width="20"/>
+  <circle cx="775" cy="545" r="5" fill="#1c1a16"/><circle cx="810" cy="545" r="5" fill="#1c1a16"/>
+</g>
+<!-- zebra -->
+<g fill="#e6dfcf">
+  <ellipse cx="1240" cy="670" rx="135" ry="55"/>
+  <circle cx="1130" cy="625" r="52"/>
+  <path d="M1170 700 v95 h25 V700 M1270 700 v95 h25 V700 M1330 690 v105 h25 V690" stroke="#1f2924" stroke-width="22"/>
+  <path d="M1190 640 l80 55 M1180 610 l85 50 M1165 585 l85 40 M1290 630 l-80 70 M1330 620 l-70 75" stroke="#1f2924" stroke-width="12"/>
+</g>
+<!-- grass -->
+<g stroke="#334a2d" stroke-width="5" opacity=".8">
+  <path d="M0 780 l20-70 M35 790 l10-80 M70 790 l25-60 M150 800 l15-75 M1100 820 l25-80 M1150 820 l10-65 M1460 820 l25-75 M1510 820 l20-55"/>
+</g>
+</svg>

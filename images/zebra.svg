@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450">
+<rect width="700" height="450" rx="28" fill="#e9e4d4"/>
+<circle cx="565" cy="95" r="58" fill="#d9c57d"/>
+<path d="M0 335 Q190 275 350 335 T700 330 V450 H0Z" fill="#b49b63"/>
+<g fill="#f1ede1">
+<ellipse cx="370" cy="285" rx="160" ry="65"/>
+<circle cx="235" cy="235" r="58"/>
+<path d="M285 325 v95 h25 M405 325 v95 h25 M500 315 v105 h25 M550 300 v120 h25" stroke="#1f2924" stroke-width="24"/>
+<path d="M285 240 l115 70 M280 210 l125 70 M270 180 l125 55 M420 225 l-110 100 M470 215 l-110 110 M520 210 l-105 115" stroke="#1f2924" stroke-width="12"/>
+</g>
+<text x="35" y="55" font-family="Georgia,serif" font-size="28" fill="#1d3b32">ZEBRA</text>
+</svg>
